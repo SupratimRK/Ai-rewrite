@@ -2,6 +2,14 @@
     <img src="docs/screenshots/01_general_dark.png" alt="AI Text Rewriter Pro Studio" width="100%">
 </p>
 
+<p align="center">
+  <a href="demo.mp4">
+    <video src="demo.mp4" width="100%" controls autoplay loop muted>
+      <a href="demo.mp4">▶ Watch Demo</a>
+    </video>
+  </a>
+</p>
+
 # ✨ AI Text Rewriter Pro - Advanced Chrome Extension for AI-Powered Writing ✨
 
 **(Transform your writing across the web with OpenAI and OpenAI-compatible APIs! 🚀)**
